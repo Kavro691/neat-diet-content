@@ -1,0 +1,451 @@
+[
+  {
+    "id": "big_morning_routine",
+    "label": "기상",
+    "description": "아침에 일어나서 준비하는 시간",
+    "defaultTimeRange": { "start": "07:00", "end": "08:00" },
+    "contextTags": ["morning", "home", "routine"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_morning_stretch_01",
+      "neat_water_first_01",
+      "neat_stairs_home_01"
+    ],
+    "iconEmoji": "🌅",
+    "colorHex": "#FFA726",
+    "order": 1,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_commute_morning",
+    "label": "출근길",
+    "description": "집에서 회사까지 대중교통으로 이동하는 시간",
+    "defaultTimeRange": { "start": "08:00", "end": "09:00" },
+    "contextTags": ["commute", "subway", "sitting", "morning"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_leg_lift_01",
+      "neat_ankle_rotate_01",
+      "neat_core_squeeze_01",
+      "neat_stairs_station_01",
+      "neat_one_stop_walk_01"
+    ],
+    "iconEmoji": "🚇",
+    "colorHex": "#4A90D9",
+    "order": 2,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_commute_car_morning",
+    "label": "출근길 (자가용)",
+    "description": "자가용으로 출근하는 시간",
+    "defaultTimeRange": { "start": "08:00", "end": "09:00" },
+    "contextTags": ["commute", "car", "sitting", "morning"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_shoulder_roll_01",
+      "neat_core_squeeze_01",
+      "neat_parking_far_01"
+    ],
+    "iconEmoji": "🚗",
+    "colorHex": "#4A90D9",
+    "order": 2,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_commute_school",
+    "label": "등교길",
+    "description": "학교까지 이동하는 시간",
+    "defaultTimeRange": { "start": "08:00", "end": "09:00" },
+    "contextTags": ["commute", "subway", "morning", "student"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_leg_lift_01",
+      "neat_ankle_rotate_01",
+      "neat_stairs_station_01"
+    ],
+    "iconEmoji": "🎒",
+    "colorHex": "#4A90D9",
+    "order": 2,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_work_am",
+    "label": "오전 업무",
+    "description": "오전 근무 시간",
+    "defaultTimeRange": { "start": "09:00", "end": "12:00" },
+    "contextTags": ["work", "sitting", "desk", "morning"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_desk_stretch_01",
+      "neat_stand_up_01",
+      "neat_water_break_01",
+      "neat_bathroom_walk_01"
+    ],
+    "iconEmoji": "💼",
+    "colorHex": "#7C4DFF",
+    "order": 3,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_work_home_am",
+    "label": "오전 재택근무",
+    "description": "집에서 오전 근무하는 시간",
+    "defaultTimeRange": { "start": "09:00", "end": "12:00" },
+    "contextTags": ["work", "home", "sitting", "morning"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_desk_stretch_01",
+      "neat_stand_up_01",
+      "neat_water_break_01",
+      "neat_balcony_walk_01"
+    ],
+    "iconEmoji": "💻",
+    "colorHex": "#7C4DFF",
+    "order": 3,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_class_am",
+    "label": "오전 수업",
+    "description": "오전 수업 시간",
+    "defaultTimeRange": { "start": "09:00", "end": "12:00" },
+    "contextTags": ["school", "sitting", "class", "morning"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_desk_stretch_01",
+      "neat_core_squeeze_01",
+      "neat_water_break_01"
+    ],
+    "iconEmoji": "📖",
+    "colorHex": "#7C4DFF",
+    "order": 3,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_lunch",
+    "label": "점심시간",
+    "description": "점심 식사 및 휴식 시간",
+    "defaultTimeRange": { "start": "12:00", "end": "13:00" },
+    "contextTags": ["lunch", "meal", "break"],
+    "supportsVariants": true,
+    "variants": [
+      {
+        "level": 0,
+        "label": "사무실에서 식사",
+        "description": "사무실 근처에서 점심 먹고 자리로 복귀",
+        "estimatedKcalDelta": 0,
+        "difficulty": "default",
+        "linkedNeatHabitIds": ["neat_stairs_office_01"],
+        "iconEmoji": "🍱"
+      },
+      {
+        "level": 1,
+        "label": "점심 산책",
+        "description": "식사 후 15분 가벼운 산책",
+        "estimatedKcalDelta": -50,
+        "difficulty": "easy",
+        "linkedNeatHabitIds": ["neat_lunch_walk_01", "neat_stairs_office_01"],
+        "iconEmoji": "🚶",
+        "badgeText": "추천"
+      },
+      {
+        "level": 2,
+        "label": "점심 운동",
+        "description": "빠른 걸음으로 30분 걷기 or 가벼운 운동",
+        "estimatedKcalDelta": -150,
+        "difficulty": "medium",
+        "linkedNeatHabitIds": ["neat_lunch_jog_01", "neat_stairs_office_01"],
+        "iconEmoji": "🏃",
+        "badgeText": "챌린지"
+      }
+    ],
+    "linkedNeatHabitIds": [],
+    "iconEmoji": "🍱",
+    "colorHex": "#66BB6A",
+    "order": 4,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_lunch_home",
+    "label": "점심시간 (재택)",
+    "description": "집에서 점심 식사 및 휴식",
+    "defaultTimeRange": { "start": "12:00", "end": "13:00" },
+    "contextTags": ["lunch", "meal", "home"],
+    "supportsVariants": true,
+    "variants": [
+      {
+        "level": 0,
+        "label": "집에서 식사",
+        "description": "집에서 점심 먹고 쉬기",
+        "estimatedKcalDelta": 0,
+        "difficulty": "default",
+        "linkedNeatHabitIds": ["neat_dish_wash_01"],
+        "iconEmoji": "🏠"
+      },
+      {
+        "level": 1,
+        "label": "동네 산책",
+        "description": "식사 후 동네 15분 산책",
+        "estimatedKcalDelta": -50,
+        "difficulty": "easy",
+        "linkedNeatHabitIds": ["neat_neighborhood_walk_01"],
+        "iconEmoji": "🚶",
+        "badgeText": "추천"
+      }
+    ],
+    "linkedNeatHabitIds": [],
+    "iconEmoji": "🍳",
+    "colorHex": "#66BB6A",
+    "order": 4,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_work_pm",
+    "label": "오후 업무",
+    "description": "오후 근무 시간",
+    "defaultTimeRange": { "start": "13:00", "end": "18:00" },
+    "contextTags": ["work", "sitting", "desk", "afternoon"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_desk_stretch_01",
+      "neat_stand_up_01",
+      "neat_water_break_01",
+      "neat_skip_snack_01"
+    ],
+    "iconEmoji": "💼",
+    "colorHex": "#7C4DFF",
+    "order": 5,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_work_home_pm",
+    "label": "오후 재택근무",
+    "description": "집에서 오후 근무하는 시간",
+    "defaultTimeRange": { "start": "13:00", "end": "18:00" },
+    "contextTags": ["work", "home", "sitting", "afternoon"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_desk_stretch_01",
+      "neat_stand_up_01",
+      "neat_water_break_01",
+      "neat_skip_snack_01"
+    ],
+    "iconEmoji": "💻",
+    "colorHex": "#7C4DFF",
+    "order": 5,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_class_pm",
+    "label": "오후 수업",
+    "description": "오후 수업 시간",
+    "defaultTimeRange": { "start": "13:00", "end": "17:00" },
+    "contextTags": ["school", "sitting", "class", "afternoon"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_desk_stretch_01",
+      "neat_core_squeeze_01",
+      "neat_water_break_01",
+      "neat_skip_snack_01"
+    ],
+    "iconEmoji": "📖",
+    "colorHex": "#7C4DFF",
+    "order": 5,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_commute_evening",
+    "label": "퇴근길",
+    "description": "회사에서 집까지 대중교통으로 이동하는 시간",
+    "defaultTimeRange": { "start": "18:00", "end": "19:00" },
+    "contextTags": ["commute", "subway", "sitting", "evening"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_leg_lift_01",
+      "neat_ankle_rotate_01",
+      "neat_core_squeeze_01",
+      "neat_stairs_station_01",
+      "neat_one_stop_walk_01"
+    ],
+    "iconEmoji": "🚇",
+    "colorHex": "#4A90D9",
+    "order": 6,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_commute_car_evening",
+    "label": "퇴근길 (자가용)",
+    "description": "자가용으로 퇴근하는 시간",
+    "defaultTimeRange": { "start": "18:00", "end": "19:00" },
+    "contextTags": ["commute", "car", "sitting", "evening"],
+    "supportsVariants": false,
+    "variants": [],
+    "linkedNeatHabitIds": [
+      "neat_shoulder_roll_01",
+      "neat_core_squeeze_01",
+      "neat_parking_far_01"
+    ],
+    "iconEmoji": "🚗",
+    "colorHex": "#4A90D9",
+    "order": 6,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_after_work",
+    "label": "퇴근 후",
+    "description": "퇴근 후 저녁 시간",
+    "defaultTimeRange": { "start": "19:00", "end": "22:00" },
+    "contextTags": ["evening", "home", "relaxation"],
+    "supportsVariants": true,
+    "variants": [
+      {
+        "level": 0,
+        "label": "집에서 휴식",
+        "description": "TV, 유튜브 등 편하게 쉬기",
+        "estimatedKcalDelta": 0,
+        "difficulty": "default",
+        "linkedNeatHabitIds": ["neat_couch_stretch_01"],
+        "iconEmoji": "📺"
+      },
+      {
+        "level": 1,
+        "label": "가벼운 산책",
+        "description": "동네 30분 산책하기",
+        "estimatedKcalDelta": -100,
+        "difficulty": "easy",
+        "linkedNeatHabitIds": ["neat_evening_walk_01", "neat_stairs_home_01"],
+        "iconEmoji": "🚶",
+        "badgeText": "추천"
+      },
+      {
+        "level": 2,
+        "label": "운동하기",
+        "description": "헬스장 or 홈트레이닝 1시간",
+        "estimatedKcalDelta": -300,
+        "difficulty": "hard",
+        "linkedNeatHabitIds": ["neat_gym_01", "neat_home_workout_01"],
+        "iconEmoji": "🏋️",
+        "badgeText": "챌린지"
+      }
+    ],
+    "linkedNeatHabitIds": [],
+    "iconEmoji": "🏠",
+    "colorHex": "#FF7043",
+    "order": 7,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_after_work_home",
+    "label": "업무 종료 후",
+    "description": "재택근무 종료 후 저녁 시간",
+    "defaultTimeRange": { "start": "18:00", "end": "22:00" },
+    "contextTags": ["evening", "home", "relaxation"],
+    "supportsVariants": true,
+    "variants": [
+      {
+        "level": 0,
+        "label": "집에서 휴식",
+        "description": "TV, 유튜브 등 편하게 쉬기",
+        "estimatedKcalDelta": 0,
+        "difficulty": "default",
+        "linkedNeatHabitIds": ["neat_couch_stretch_01"],
+        "iconEmoji": "📺"
+      },
+      {
+        "level": 1,
+        "label": "가벼운 산책",
+        "description": "동네 30분 산책하기",
+        "estimatedKcalDelta": -100,
+        "difficulty": "easy",
+        "linkedNeatHabitIds": ["neat_evening_walk_01", "neat_stairs_home_01"],
+        "iconEmoji": "🚶",
+        "badgeText": "추천"
+      }
+    ],
+    "linkedNeatHabitIds": [],
+    "iconEmoji": "🌙",
+    "colorHex": "#FF7043",
+    "order": 7,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "big_after_school",
+    "label": "방과 후",
+    "description": "학교 끝난 후 저녁 시간",
+    "defaultTimeRange": { "start": "17:00", "end": "22:00" },
+    "contextTags": ["evening", "home", "student"],
+    "supportsVariants": true,
+    "variants": [
+      {
+        "level": 0,
+        "label": "집에서 휴식",
+        "description": "집에서 편하게 쉬기",
+        "estimatedKcalDelta": 0,
+        "difficulty": "default",
+        "linkedNeatHabitIds": ["neat_couch_stretch_01"],
+        "iconEmoji": "🎮"
+      },
+      {
+        "level": 1,
+        "label": "가벼운 운동",
+        "description": "30분 산책이나 가벼운 운동",
+        "estimatedKcalDelta": -100,
+        "difficulty": "easy",
+        "linkedNeatHabitIds": ["neat_evening_walk_01"],
+        "iconEmoji": "🚶",
+        "badgeText": "추천"
+      }
+    ],
+    "linkedNeatHabitIds": [],
+    "iconEmoji": "📚",
+    "colorHex": "#FF7043",
+    "order": 7,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  }
+]

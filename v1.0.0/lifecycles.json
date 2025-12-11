@@ -1,0 +1,84 @@
+[
+  {
+    "id": "lifecycle_office_subway",
+    "name": "직장인 (대중교통)",
+    "description": "대중교통으로 출퇴근하는 직장인을 위한 템플릿입니다. 지하철이나 버스 안에서 할 수 있는 NEAT 습관들이 포함되어 있어요.",
+    "archetype": "office_worker",
+    "commuteType": "subway",
+    "bigHabitIds": [
+      "big_morning_routine",
+      "big_commute_morning",
+      "big_work_am",
+      "big_lunch",
+      "big_work_pm",
+      "big_commute_evening",
+      "big_after_work"
+    ],
+    "iconEmoji": "🏢",
+    "isDefault": true,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "lifecycle_office_car",
+    "name": "직장인 (자가용)",
+    "description": "자가용으로 출퇴근하는 직장인을 위한 템플릿입니다. 운전 중 할 수 있는 가벼운 습관들과 주차 후 걷기 습관이 포함되어 있어요.",
+    "archetype": "office_worker",
+    "commuteType": "car",
+    "bigHabitIds": [
+      "big_morning_routine",
+      "big_commute_car_morning",
+      "big_work_am",
+      "big_lunch",
+      "big_work_pm",
+      "big_commute_car_evening",
+      "big_after_work"
+    ],
+    "iconEmoji": "🚗",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "lifecycle_remote",
+    "name": "재택근무",
+    "description": "집에서 일하는 재택근무자를 위한 템플릿입니다. 출퇴근이 없는 대신 실내에서 할 수 있는 다양한 NEAT 습관들이 포함되어 있어요.",
+    "archetype": "remote",
+    "commuteType": "none",
+    "bigHabitIds": [
+      "big_morning_routine",
+      "big_work_home_am",
+      "big_lunch_home",
+      "big_work_home_pm",
+      "big_after_work_home"
+    ],
+    "iconEmoji": "🏠",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "lifecycle_student",
+    "name": "학생",
+    "description": "학교에 다니는 학생을 위한 템플릿입니다. 수업 시간 사이, 도서관에서 할 수 있는 습관들이 포함되어 있어요.",
+    "archetype": "student",
+    "commuteType": "subway",
+    "bigHabitIds": [
+      "big_morning_routine",
+      "big_commute_school",
+      "big_class_am",
+      "big_lunch",
+      "big_class_pm",
+      "big_commute_evening",
+      "big_after_school"
+    ],
+    "iconEmoji": "📚",
+    "isDefault": false,
+    "isActive": true,
+    "createdAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": "2025-12-11T00:00:00.000Z"
+  }
+]
